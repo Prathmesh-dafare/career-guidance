@@ -10,7 +10,7 @@ const auth = (req, res, next) => {
   } catch (err) {
     res.status(401).json({ error: 'Invalid token.' });
   }
-};
+ };
 
 const optionalAuth = (req, res, next) => {
   const token = req.header('Authorization')?.replace('Bearer ', '');
