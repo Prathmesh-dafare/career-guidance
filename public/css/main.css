@@ -2568,7 +2568,7 @@ select.form-input option {
   pointer-events: auto;
 }
 
-/* Prevent overflow on mobile */
+/* Prevent overflow  on mobile */
 .no-overflow {
   overflow-x: hidden;
 }
