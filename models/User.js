@@ -48,6 +48,6 @@ userSchema.methods.calculateOverallScore = function() {
     this.scores.interview * 0.4 +
     this.scores.skills * 0.3
   );
-};
+ };
 
 module.exports = mongoose.model('User', userSchema);
