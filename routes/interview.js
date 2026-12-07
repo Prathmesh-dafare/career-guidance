@@ -4,7 +4,7 @@ const { auth } = require("../middleware/auth");
 const Interview = require("../models/Interview");
 const User = require("../models/User");
 
-// Temporary in-memory sessions while interview is active
+// Temporary in-memory  sessions while interview is active
 const sessions = new Map();
 
 /**
