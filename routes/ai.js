@@ -65,7 +65,7 @@ async function callGroq(prompt, systemContext = "") {
   throw lastError || new Error("Groq API request failed");
 }
 
-// Demo responses when API key not set
+// Demo  responses when API key not set
 const demoResponses = {
   interview: [
     "Great question! Can you explain the difference between synchronous and asynchronous programming? Give me an example of when you'd use each.",
