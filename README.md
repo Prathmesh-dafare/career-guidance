@@ -2,7 +2,7 @@
 
 A production-ready, full-stack SaaS application for AI-powered career preparation. Built with Node.js, Express, MongoDB, and Google Gemini AI.
 
----
+----
 
 ## ✨ Features
 
