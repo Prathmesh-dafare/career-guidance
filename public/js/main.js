@@ -1,5 +1,5 @@
 // ============================================
-// CareerAI - Core Utilities
+// CareerAI - Core Utilities 
 // ============================================
 
 const API = {
