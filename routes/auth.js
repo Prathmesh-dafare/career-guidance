@@ -29,7 +29,7 @@ const generateToken = (user) => {
   });
 };
 
-// Demo users for when DB is not connected
+// Demo  users for when DB is not connected
 const demoUsers = new Map();
 
 // Forgot password
