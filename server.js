@@ -8,7 +8,7 @@ const path = require("path");
 
 const app = express();
 
-// Security middleware
+//  Security middleware
 app.use(
   helmet({
     contentSecurityPolicy: {
